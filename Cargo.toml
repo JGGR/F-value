@@ -30,7 +30,7 @@ dirs = "7.0.0"
 esox = "0.2.5"
 locale_config = "0.3.0"
 miniz_oxide = "0.9.1"
-pdf-writer = "0.15.0"
+pdf-writer = "0.16.0"
 png = "0.18.1"
 raylib = { version = "6.0.0", features = [
     "raygui",
