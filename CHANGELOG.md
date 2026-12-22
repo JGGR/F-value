@@ -1,3 +1,11 @@
+## [0.2.4] - Unreleased
+
+### Changed
+
+- Bump `pdf-writer` to `0.16.0`
+- Bump `chrono` to `0.4.46`
+- Bump `clap` to `4.6.10`
+
 ## [0.2.3] - 2026-11-15
 
 ### Added
